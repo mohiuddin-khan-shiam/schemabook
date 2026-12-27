@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest a new SQL safety rule, report format, or CLI option.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      placeholder: What migration safety workflow would this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      placeholder: Describe desired rule ID, CLI flag, or output schema.
+    validations:
+      required: true

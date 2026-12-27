@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "tool": "schemabook",
+  "migrations": {
+    "R__active_users_view.sql": {
+      "type": "REPEATABLE",
+      "version": "",
+      "sha256": "a291e290cd9640432b35788fabc6de305fe505bef41e281f92a9e3880b25e1e8",
+      "description": "active users view"
+    },
+    "U002__undo_add_users_table.sql": {
+      "type": "UNDO",
+      "version": "002",
+      "sha256": "04360c14379f3bc9aa657a5e8587ff2cdb22c7d5f66bcdcd2ccdc15c1d5f8341",
+      "description": "undo add users table"
+    },
+    "V001__init_schema.sql": {
+      "type": "VERSIONED",
+      "version": "001",
+      "sha256": "2a9a5443cbadd762b4e5f6a87858444b7beaadeb36f5661d2d63dbfe2550a4ec",
+      "description": "init schema"
+    },
+    "V002__add_users_table.sql": {
+      "type": "VERSIONED",
+      "version": "002",
+      "sha256": "8300cd046dc7cdde8f188300c79018158ddd45791a210234c10af725fc33c4ad",
+      "description": "add users table"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a bug, false positive, or unexpected exit code in schemabook.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      placeholder: Describe the unexpected behavior or SQL lint false positive/negative.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction SQL / command
+      placeholder: Provide minimal migration filename(s), SQL snippet, and CLI flags used.
+    validations:
+      required: true
+  - type: input
+    id: java-version
+    attributes:
+      label: Java & Maven versions
+      placeholder: e.g. Temurin 21.0.5, Maven 3.9.9
